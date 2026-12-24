@@ -1,0 +1,11 @@
+﻿PlayTV incluye estos componentes de terceros:
+
+- mpv 0.42.0 (bin\mpv.exe), software libre con licencia GPL v2 o posterior.
+  Código fuente: https://github.com/mpv-player/mpv/tree/v0.42.0
+- FFmpeg 9.1 "essentials" (bin\ffmpeg.exe), compilación de gyan.dev con licencia GPL v3.
+  Código fuente: https://ffmpeg.org/download.html  -  Compilación: https://www.gyan.dev/ffmpeg/builds/
+- Vulkan Loader (bin\vulkan-1.dll), Khronos Group.
+- Bibliotecas de Microsoft Visual C++ (msvcp140.dll, vcruntime140.dll, vcruntime140_1.dll),
+  propiedad de Microsoft.
+
+Textos de las licencias GPL: https://www.gnu.org/licenses/

@@ -1,0 +1,3 @@
+# Se generan al compilar o se descargan con obtener-motor.ps1
+/bin/
+*.exe
